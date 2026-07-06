@@ -1,0 +1,31 @@
+# ──────────────────────────────────────────────────────────────────────
+# Gitignore rules for SmartFlow Project
+# ──────────────────────────────────────────────────────────────────────
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python Caches & Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output & Build Artifacts
+submission.csv
+build/
+dist/
+*.egg-info/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.agents/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
